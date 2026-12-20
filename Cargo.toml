@@ -1,0 +1,8 @@
+[package]
+name = "belajar-rust"
+version = "0.1.0"
+edition = "2021"
+description = "Materi belajar Rust dari nol dalam Bahasa Indonesia"
+license = "MIT"
+
+[dependencies]
