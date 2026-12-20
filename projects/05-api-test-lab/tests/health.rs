@@ -1,7 +1,6 @@
 use api_test_lab::app;
-use axum::body::Body;
+use axum::{body::Body, http::Request};
 use http_body_util::BodyExt;
-use http::Request;
 use tower::ServiceExt;
 
 #[tokio::test]
